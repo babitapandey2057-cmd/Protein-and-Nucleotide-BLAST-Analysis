@@ -1,0 +1,13 @@
+## Evolutionary Comparison of TP53 Across Four Species
+
+To investigate the evolutionary conservation of TP53, four protein sequences from different mammalian species were selected from the NCBI BLASTp results. Their sequence identities were compared against the human TP53 query sequence from *Homo sapiens*.
+
+Organism	Identity(%)	Query coverage	E-value	Bit score
+Pongo abelii	94.40	100%	0.0	382
+Papio anubis	95.67	100%	0.0	393
+Bos taurus	78.93	100%	0.0	386
+Alexandromys fortis	83.29	100%	0.0	391
+
+### Interpretation
+
+The results demonstrate that TP53 is highly conserved across the selected mammalian species. The olive baboon and Sumatran orangutan showed high sequence identities of 95.67% and 94.40%, respectively, reflecting their close evolutionary relationship with humans. Domestic cattle showed a lower identity of 78.93%, while the Zaisan vole showed 83.29% identity. Although sequence identity generally tends to decrease with increasing evolutionary distance, the results do not follow a perfectly consistent pattern. This may reflect differences in evolutionary history, sequence variation, and protein annotation. Overall, the BLASTp results support the evolutionary conservation of TP53 across mammals, although the vole hit requires additional validation because it is annotated as a hypothetical protein.

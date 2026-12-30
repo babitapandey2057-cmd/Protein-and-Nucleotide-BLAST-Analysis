@@ -1,0 +1,3 @@
+BLASTn Analysis of Human TP53 mRNA
+
+A 300-nucleotide fragment was extracted from the human TP53 mRNA sequence obtained from NCBI. The sequence was submitted to NCBI BLASTn against the Nucleotide collection (nr/nt) database using the Megablast algorithm. The search identified a matching sequence annotated as Homo sapiens tumor protein p53 (TP53), transcript variant 10, mRNA from Homo sapiens. The alignment showed [100]% sequence identity and [100]% query coverage, with an E-value of [1e-177]. The matching accession was NM_0014072. These results confirm that the selected nucleotide fragment corresponds to the human TP53 gene.

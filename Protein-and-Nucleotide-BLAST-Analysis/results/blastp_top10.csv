@@ -1,0 +1,40 @@
+BLASTp Results of TP53 protein in Hamo sapiens
+
+Organism	Identity(%)	Query Coverage	E-value	Bitscore
+Gorilla gorilla	99.75	100%	0.0	814
+Homo sapienes	100.00	100%	0.0	814
+Homo sapienes	100.00	100%	0.0	814
+Homo sapienes	100.00	100%	0.0	813
+Homo sapienes	100.00	100%	0.0	813
+Homo sapienes	99.75	100%	0.0	813
+Homo sapienes	99.75	100%	0.0	812
+Homo sapienes	99.75	100%	0.0	812
+Homo sapienes	99.75	100%	0.0	812
+Gorilla gorilla  gorilla 	99.75	100%	0.0	812
+
+E-value (Expect value) in BLAST
+The E-value (Expect value) indicates how many sequence matches with an alignment score equal to or better than the one observed would be expected to occur by chance when searching a particular database.
+
+A lower E-value indicates a more statistically significant match, meaning that the observed similarity is less likely to be due to chance. For example, an E-value of 0.01 indicates that approximately 0.01 such matches would be expected by chance under the search conditions. In contrast, an E-value of 0.0 represents an extremely small value rounded to zero in the BLAST results.
+
+In my TP53 BLASTp analysis, the top 10 hits displayed E-values of 0.0, indicating highly significant sequence alignments. These results, together with high percentage identity and 100% query coverage, support the presence of strong similarity between the human TP53 protein and the matching sequences
+.
+
+## Evolutionary Comparison of TP53 Across Four Species
+
+To investigate the evolutionary conservation of TP53, four protein sequences from different mammalian species were selected from the NCBI BLASTp results. Their sequence identities were compared against the human TP53 query sequence from *Homo sapiens*.
+
+Organism	Identity(%)	Query coverage	E-value	Bit score
+Pongo abelii	94.40	100%	0.0	382
+Papio anubis	95.67	100%	0.0	393
+Bos taurus	78.93	100%	0.0	386
+Alexandromys fortis	83.29	100%	0.0	391
+
+
+### Interpretation
+
+The results demonstrate that TP53 is highly conserved across the selected mammalian species. The olive baboon and Sumatran orangutan showed high sequence identities of 95.67% and 94.40%, respectively, reflecting their close evolutionary relationship with humans. Domestic cattle showed a lower identity of 78.93%, while the Zaisan vole showed 83.29% identity. Although sequence identity generally tends to decrease with increasing evolutionary distance, the results do not follow a perfectly consistent pattern. This may reflect differences in evolutionary history, sequence variation, and protein annotation. Overall, the BLASTp results support the evolutionary conservation of TP53 across mammals, although the vole hit requires additional validation because it is annotated as a hypothetical protein.
+
+BLASTn Analysis of Human TP53 mRNA
+
+A 300-nucleotide fragment was extracted from the human TP53 mRNA sequence obtained from NCBI. The sequence was submitted to NCBI BLASTn against the Nucleotide collection (nr/nt) database using the Megablast algorithm. The search identified a matching sequence annotated as Homo sapiens tumor protein p53 (TP53), transcript variant 10, mRNA from Homo sapiens. The alignment showed [100]% sequence identity and [100]% query coverage, with an E-value of [1e-177]. The matching accession was NM_0014072. These results confirm that the selected nucleotide fragment corresponds to the human TP53 gene.
