@@ -1,0 +1,3 @@
+Experimentally solved structure in RCSB PDB
+Method: X-ray Diffraction
+Resolution: 1.16 Å

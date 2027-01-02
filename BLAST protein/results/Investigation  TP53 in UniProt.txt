@@ -1,0 +1,6 @@
+Investigation  TP53 in UniProt
+Protein Length: 393
+
+Location in the cell: Predominantly nuclear but localizes to the cytoplasm when expressed with isoform 4.
+
+2-associated diseases: Esophageal cancer (MIM:133239) , Li-Fraumeni Syndrome (MIM:151623)

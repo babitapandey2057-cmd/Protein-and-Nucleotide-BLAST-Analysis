@@ -1,0 +1,18 @@
+GENE AND PROTEIN FACT SHEET
+Human Gene TP53
+1.	Gene Identification
+Feature	Information
+Organism	Homo sapienes
+Gene Symbol	TP53
+Full gene name	Tumor protein p53
+NCBI gene ID	7157
+UniProt accession	P04637
+Chromosome Location	17p13.1
+Number of exons	13
+
+2.	Biological Function: This gene encodes a tumor suppressor protein containing transcriptional activation, DNA binding, and oligomerization domains. 
+
+3.	Gene sequences:
+>NM_000546.6 Homo sapiens tumor protein p53 (TP53), transcript variant 1, mRNA
+
+>NP_000537.3 cellular tumor antigen p53 isoform a [Homo sapiens]
